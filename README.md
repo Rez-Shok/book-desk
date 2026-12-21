@@ -3,7 +3,7 @@
 Read PDF and EPUB books in Obsidian the way you read a paper book: a book that lies open on a desk, with pages that turn,
 edges that show how far you are, a pen, a highlighter, sticky notes and index cards.
 
-![A book open on the desk, with a highlight, a sticky note, page flags and an index card](images/desk.png)
+![A book open on the desk, with a highlight, a sticky note, page flags and an index card](https://cdn.jsdelivr.net/gh/Rez-Shok/book-desk@main/images/desk.png)
 
 ## What you can do
 
